@@ -12,20 +12,15 @@
 .DS_Store
 Thumbs.db
 
-# Backend (Java / Maven)
+# Backend
 backend/target/
 backend/.mvn/wrapper/maven-wrapper.jar
 backend/mvnw
 backend/mvnw.cmd
 backend/.idea/
-
-# Local configuration files containing sensitive data / credentials
-# Prevent application-dev.yaml from being checked into git to keep development credentials local
 backend/src/main/resources/application-dev.yaml
-backend/src/main/resources/application-dev.properties
-backend/src/main/resources/application-dev.yml
 
-# Frontend (Node / Vite / React)
+# Frontend
 frontend/node_modules/
 frontend/dist/
 frontend/dist-ssr/
